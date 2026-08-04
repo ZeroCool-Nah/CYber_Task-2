@@ -6,9 +6,9 @@ import time
 
 users = {
     "nahu": "1234",
-    "john": "abcd",
-    "alice": "pass123",
-    "george": "123abcd"
+    "abel": "abcd",
+    "biniyam": "pass123",
+    "gedion": "123abcd"
 }
 
 
